@@ -1,0 +1,41 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.ruff_cache/
+# Runtime data, settings and logs
+/data/
+pet_profile.json*
+kitten_settings.json*
+kitten_native_crashlog
+*.log
+*.corrupt
+*.tmp
+*.bak
+.env
+.env.*
+# Local build and preview output
+/build/
+/dist/
+/dist_stage/
+/releases/
+*.spec
+*.exe
+*.zip
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+/standalone/
+/.local-kitten-paths
+/kitten.stop
+/kitten.center
+*.pfx
+*.pem
+*.key
+*.p12
+/desktop.ini

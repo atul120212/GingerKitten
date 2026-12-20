@@ -1,0 +1,13 @@
+GingerKitten voice recordings and edits
+All audio in this folder is distributed under CC BY-SA 3.0 Unported.
+https://creativecommons.org/licenses/by-sa/3.0/
+Changes include excerpting, mono conversion, filtering, gain and fades.
+
+call and chirp - Tobias Puderer, Felis silvestris catus meows
+https://commons.wikimedia.org/wiki/File:Felis_silvestris_catus_meows.ogg
+roll - Barvinok, Purring and meowing
+https://commons.wikimedia.org/wiki/File:Purring_and_meowing.ogg
+purr - Sgerbic, Cat Purring
+https://commons.wikimedia.org/wiki/File:Cat_Purring.ogg
+bright - Dan Crosby (Dcrosby), Meow
+https://commons.wikimedia.org/wiki/File:Meow.ogg

@@ -1,0 +1,1 @@
+"""GingerKitten desktop companion package."""
